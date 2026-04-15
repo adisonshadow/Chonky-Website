@@ -1,0 +1,32 @@
+{
+  "name": "chonky-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "chonky:build": "chonky build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@chonkylang/runtime": "0.1.1",
+    "refractor": "^5.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.6.1",
+    "react-syntax-highlighter": "^16.1.1"
+  },
+  "devDependencies": {
+    "@chonkylang/cli": "0.1.1",
+    "@chonkylang/vite-plugin": "0.1.1",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/react-syntax-highlighter": "^15.5.13",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.8.0",
+    "vite": "^5.4.19",
+    "vitest": "^3.1.0"
+  }
+}
